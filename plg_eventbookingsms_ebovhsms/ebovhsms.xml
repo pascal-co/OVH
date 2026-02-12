@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension version="4.2.0" type="plugin" group="eventbookingsms" method="upgrade">
+    <name>PLG_EVENTBOOKINGSMS_EBOVHSMS_TITLE</name>
+    <author>Joomla Conseil</author>
+    <creationDate>2026-02-05</creationDate>
+    <copyright>Copyright 2010 - 2026 Joomla conseil</copyright>
+    <license>https://www.gnu.org/licenses/gpl-2.0.html GNU/GPL</license>
+    <authorEmail>contact@joomla-conseil.com</authorEmail>
+    <authorUrl>https://joomla-conseil.com</authorUrl>
+    <version>1.0.1</version>
+    <description>PLG_EVENTBOOKINGSMS_EBOVHSMS_DESC</description>
+    <files>
+        <filename plugin="ebovhsms">ebovhsms.php</filename>		
+    </files>
+<!-- Fichiers de langue -->
+    <languages>
+        <language tag="fr-FR">language/fr-FR.plg_eventbookingsms_ebovhsms.sys.ini</language>
+        <language tag="fr-FR">language/fr-FR.plg_eventbookingsms_ebovhsms.ini</language>
+    </languages>
+    <config>
+        <fields name="params">
+            <fieldset name="basic">
+                <field name="api_key" type="text" size="60" label="PLG_EVENTBOOKINGSMS_EBOVHSMS_API_KEY_LABEL" required="true" />                
+                <field name="api_secret" type="password" size="60" label="PLG_EVENTBOOKINGSMS_EBOVHSMS_API_SECRET_LABEL" required="true"  />                
+                <field name="consumer_key" type="password" size="60" label="PLG_EVENTBOOKINGSMS_EBOVHSMS_CONSUMER_KEY_LABEL" required="true"  />                
+                <field name="prefix" type="text" size="60" default="+33" label="PLG_EVENTBOOKINGSMS_EBOVHSMS_PREFIX_LABEL" description="PLG_EVENTBOOKINGSMS_EBOVHSMS_PREFIX_DESC" />
+
+                <field name="serviceName" type="text" size="10" label="PLG_EVENTBOOKINGSMS_EBOVHSMS_SERVICE_LABEL" default="" placeholder="PLG_EVENTBOOKINGSMS_EBOVHSMS_SERVICE_PLACEHOLDER" description=""  />
+                <field name="sender" type="text" size="60" label="PLG_EVENTBOOKINGSMS_EBOVHSMS_SENDER_LABEL" default="NOMEXPEDITEUROVH" description="PLG_EVENTBOOKINGSMS_EBOVHSMS_SENDER_DESC" required="true" />
+            </fieldset>
+        </fields>
+    </config>
+    <!-- Déclaration de la bibliothèque requise -->
+    <libraries>
+        <library name="guzzlelib" minversion="7.0.0" />
+    </libraries>
+
+    <updateservers>
+        <server type="extension" priority="2" name="PLG_EVENTBOOKINGSMS_EBOVHSMS_UPDATES">https://updateserver.joomla-conseil.com/ovh/plg_eventbookingsms_ebovhsms.xml</server>
+    </updateservers>
+
+
+</extension>
